@@ -40,7 +40,7 @@ const RECORD = [
   { name: '1st of 5 teams, multiple months', role: 'Teleperformance, and 1st on my own team', work: 'Booking support' },
   { name: 'Flyer redesign adopted', role: 'RTR', work: 'Approved for ongoing use' },
   { name: 'Facility headings fixed', role: 'RTR', work: 'Noticed by my supervisor' },
-  { name: 'About 3 hrs to about 1', role: 'Schedule prep, with three macros', work: 'Estimated' },
+  { name: 'About 3 hrs to about 1', role: 'Schedule prep, with my schedule macro', work: 'Estimated' },
 ]
 
 /** A ledger of rows: tile, title over a short note, optional index. Fewer
