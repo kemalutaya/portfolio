@@ -5,8 +5,8 @@ import { asset } from '@/lib/asset'
  *
  * Every string is condensed from the old static pages (da/index.html and
  * va/index.html) and the matching résumés. Figures keep their qualifier.
- * The healthcare role names Resident Eye Care Associates, as About and all
- * three résumés already do.
+ * The healthcare role names the agency, RTR, as About and all three résumés
+ * do. The client is never named.
  */
 
 export type RoleKey = 'da' | 'va'
@@ -109,8 +109,8 @@ export const roles: Record<RoleKey, Role> = {
       },
       {
         role: 'Medical Virtual Administrative Assistant',
-        org: 'Resident Eye Care Associates',
-        dates: 'Nov 2023–Jul 2026 · Remote',
+        org: 'RTR',
+        dates: 'Nov 2023–Dec 2026 · Remote',
         bullets: [
           'Reviewed roughly 100 patient records a shift and prepared around 50 charts a day, working to next-day deadlines.',
           'Entered ICD-10 and CPT codes, reviewed medication and diagnosis history, and edited physician dictation from voice recordings.',
@@ -150,7 +150,7 @@ export const roles: Record<RoleKey, Role> = {
       },
       {
         title: 'Customer Communication',
-        description: 'Phone and written support for customer questions, bookings, and issue resolution, with a calm and professional tone.',
+        description: 'Written support for customer questions, bookings, and issue resolution, with a calm and professional tone.',
       },
       {
         title: 'Scheduling & Coordination',
@@ -169,8 +169,8 @@ export const roles: Record<RoleKey, Role> = {
     experience: [
       {
         role: 'Virtual Administrative Assistant (Back-Office)',
-        org: 'Resident Eye Care Associates',
-        dates: 'Nov 2023–Jul 2026 · Remote, full-time',
+        org: 'RTR',
+        dates: 'Nov 2023–Dec 2026 · Remote, full-time',
         bullets: [
           'Reviewed roughly 100 records a shift and prepared around 50 patient charts a day to next-day deadlines.',
           'Ran about 50 data verification checks a day across four portals before records were processed.',

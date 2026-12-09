@@ -36,14 +36,14 @@ export const ROLES: HomeRow[] = [
 // Home card is wide, so the title carries role and employer in full; `short`
 // takes over on the narrowest laptops, and the years always show.
 export const EXPERIENCE: HomeRow[] = [
-  { title: 'Medical VA, Resident Eye Care Associates', short: 'Medical VA, eye care', note: 'Back-office for a U.S. eye care practice', when: '2023–26' },
+  { title: 'Medical VA, RTR', short: 'Medical VA, eye care', note: 'Back-office for a U.S. eye care practice', when: '2023–26' },
   { title: 'Subject matter expert, Optum', short: 'SME, Optum', note: 'Coached agents across up to 3 teams', when: '2022–23' },
   { title: 'Prior authorization, Optum', short: 'Prior auth, Optum', note: 'Provider requests across 8 U.S. states', when: '2020–22' },
 ]
 
 // The screening questions, answered before they are asked.
 export const AVAILABILITY: HomeRow[] = [
-  { Icon: CalendarCheck, title: 'Starts immediately', note: 'Ready to start now' },
+  { Icon: CalendarCheck, title: 'Currently employed', note: 'Start date to be agreed' },
   { Icon: Briefcase, title: 'Full or part-time', note: 'Contract work too' },
   { Icon: Clock, title: 'U.S. and UK hours', note: 'Remote, from the Philippines' },
   { Icon: Handshake, title: '15-min intro call', note: 'Book it on the Contact page' },

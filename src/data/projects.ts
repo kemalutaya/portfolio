@@ -33,7 +33,7 @@ export const automations: CaseItem[] = [
     id: 'schedules',
     title: 'Physician schedules',
     short: '18 doctors, each assigned 1 to 10 facilities a day. Right doctor, CC and files.',
-    desc: "18 doctors, each assigned 1 to 10 facilities a day. The macro matches the highlighted facility to the right doctor's email, CCs the right staff and attaches the right files, which removes wrong-doctor, wrong-CC and wrong-attachment errors. Daily schedule prep went from about 3 hours to about 1 (estimated, based on the previous manual process).",
+    desc: "18 doctors, each assigned 1 to 10 facilities a day. Starting from files I download by hand from Compulink, the macro matches the highlighted facility to the right doctor's email, CCs the right staff and attaches the right files, which removes wrong-doctor, wrong-CC and wrong-attachment errors. Daily schedule prep went from about 3 hours to about 1 (estimated, based on the previous manual process).",
   },
   {
     id: 'notifications',

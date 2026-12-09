@@ -23,8 +23,8 @@ CONTACT = [
 EDUCATION = 'Bachelor of Science in Computer Engineering, STI College Surigao (Aug 2019)'
 HIPAA = 'HIPAA Certified, Biologix (2024, renewed 2026)'
 AI_TRAINING = 'AI Training, Claude Academy: AI Fluency, AI capabilities and limitations (2026)'
-RECA = 'Resident Eye Care Associates'
-RECA_DATES = 'Nov 2023 - Jul 2026'
+RTR = 'RTR'
+RTR_DATES = 'Nov 2023 - Dec 2026'
 OPTUM = 'Optum | Cebu City, Philippines (Hybrid)'
 
 RESUMES = [
@@ -32,31 +32,31 @@ RESUMES = [
         'file': 'Kem-Alutaya-Resume.pdf',
         'title': 'Kem Alutaya - Resume',
         'subject': 'Medical Virtual Administrative Assistant',
-        'headline': 'Medical Virtual Administrative Assistant | Ophthalmology &amp; Insurance Verification',
+        'headline': 'Medical Virtual Administrative Assistant | Eye Care Back-Office &amp; Insurance Verification',
         'where': 'Philippines (Remote, available for UK &amp; US hours)',
         'summary': (
-            'Medical virtual administrative assistant with 5+ years in U.S. healthcare back-office work: nearly 3 '
+            'Medical virtual administrative assistant with 5+ years in U.S. healthcare back-office work: 3+ '
             'years with a U.S. eye care practice (chart prep, EMR records, and insurance eligibility for NJ, PA, '
             'and DE patients), and before that 2 years in prior authorization at Optum, then a year as the '
             'team’s subject matter expert. Built Excel, Outlook, and Word macros that cut daily schedule prep '
             'from about 3 hours to about 1. Available full-time or part-time on UK or US business hours.'
         ),
         'jobs': [
-            ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
+            ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RTR_DATES, RTR, [
                 'Pre-charted about 50 patient charts a day in Compulink ahead of physician schedules, supporting '
-                '15-25 partner facilities.',
+                '50+ partner facilities.',
                 'For each chart, reviewed medical history, entered allergies, diagnoses and ICD-10/CPT codes, '
                 'and checked medication and order history for conditions including diabetes, glaucoma, and '
                 'multiple sclerosis.',
                 'Ran about 50 insurance eligibility and benefits checks a day across Availity, NJMMIS, Davis Vision, '
                 'and March Vision for NJ, PA, and DE patients, confirming coverage before appointments.',
                 'Checked patient status (admitted, discharged, deceased) and medications in PointClickCare for '
-                'the 15-25 facilities on each day’s physician schedule.',
+                'the facilities on each day’s physician schedule.',
                 'Ran about 20 diagnosis-based record look-ups (PDPM) a day across facility charts.',
                 'Sent 25+ templated notifications a day to outside facilities to schedule and confirm physician '
                 'visit dates.',
-                'When main tasks were done, reviewed 10-15 pages of Explanation of Benefits (EOBs) a day, '
-                '10-20 patients per page, matching dollar amounts to CPT codes and flagging deductible or POS '
+                'When main tasks were done, reviewed about 10 pages of Explanation of Benefits (EOBs) per batch, '
+                '10+ patients per page, matching dollar amounts to CPT codes and flagging deductible or POS '
                 '11 cases to the client.',
                 'Noticed facilities missing the heading doctors see on their schedule, and added the missing '
                 'ones on my own for consistency. My supervisor noticed before I mentioned it.',
@@ -90,7 +90,7 @@ RESUMES = [
         'certs': [HIPAA, 'Virtual Assistant Training: Ready To Round, 360MVA, VA Of The Future (2024)', AI_TRAINING],
         'skills': [
             'Chart prep: pre-charting, allergy and diagnosis entry, medication and order history review',
-            'EMR/EHR: Compulink (patient creation, demographics, encounters, ICD-10/CPT coding, scanning, '
+            'EMR/EHR: Compulink (patient creation, demographics, encounters, ICD-10/CPT entry, scanning, '
             'referrals, reporting), PointClickCare (census and status tracking)',
             'Insurance eligibility and benefits verification: Availity, NJMMIS, Davis Vision, March Vision',
             'Prior authorization case documentation and outcome determination',
@@ -113,12 +113,12 @@ RESUMES = [
             'large daily record volumes. Available full-time or part-time on UK or US hours.'
         ),
         'jobs': [
-            ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
+            ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RTR_DATES, RTR, [
                 'Processed about 50 insurance eligibility and benefits verifications per day, cross-referencing four '
                 'separate platforms against strict accuracy and compliance requirements.',
                 'Pre-charted and entered clinical documentation into structured records for about 50 patient charts per '
                 'day, following detailed data-entry and compliance guidelines.',
-                'Reviewed and audited facility records daily across 15-25 partner facilities, verifying '
+                'Reviewed and audited facility records daily across a network of 50+ partner facilities, verifying '
                 'and correcting status and demographic data.',
                 'Noticed facilities missing a standard schedule heading and added the missing ones on my own for '
                 'consistency; my supervisor noticed the fix before I mentioned it.',
@@ -183,9 +183,9 @@ RESUMES = [
             'part-time on UK or US business hours.'
         ),
         'jobs': [
-            ('Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
+            ('Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RTR_DATES, RTR, [
                 'Maintained and updated records daily across two internal systems, verifying status and '
-                'demographic changes across 15-25 facilities.',
+                'demographic changes for a network of 50+ facilities.',
                 'Performed about 50 data verification checks per day across four platforms to confirm accuracy '
                 'before processing.',
                 'Processed documentation including referrals, demographic updates, consent records, and '

@@ -81,8 +81,8 @@ function ListCard({ to, Icon, title, rows }: { to: string; Icon: Icon; title: st
 const RECORD = [
   { text: 'A team I coached as subject matter expert ranked 1st of 5.', source: 'Optum', to: '/about' },
   { text: 'My team placed 1st of 5 in multiple months, and I placed 1st on my own team.', source: 'Teleperformance', to: '/va' },
-  { text: 'My redesigned facility flyer was approved for ongoing use.', source: 'Resident Eye Care Associates', to: '/projects' },
-  { text: 'I added the missing facility headings. My supervisor noticed before I mentioned it.', source: 'Resident Eye Care Associates', to: '/projects' },
+  { text: 'My redesigned facility flyer was approved for ongoing use.', source: 'RTR', to: '/projects' },
+  { text: 'I added the missing facility headings. My supervisor noticed before I mentioned it.', source: 'RTR', to: '/projects' },
 ] as const
 
 export function HomeExplore() {

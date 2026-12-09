@@ -26,9 +26,9 @@ type Role = {
 const EXPERIENCE: Role[] = [
   {
     index: '01',
-    when: 'Nov 2023–Jul 2026',
-    title: 'Medical Virtual Administrative Assistant, Resident Eye Care Associates',
-    detail: 'About 50 charts and about 50 eligibility checks a day across Availity, NJMMIS, Davis Vision and March Vision, supporting 15 to 25 facilities.',
+    when: 'Nov 2023–Dec 2026',
+    title: 'Medical Virtual Administrative Assistant, RTR',
+    detail: 'About 50 charts and about 50 eligibility checks a day across Availity, NJMMIS, Davis Vision and March Vision, for a network of 50+ facilities.',
   },
   {
     index: '02',
@@ -71,7 +71,7 @@ export default function AboutGrid() {
 
           <p className="agrid__note">
             I verify insurance eligibility, keep patient records accurate, prepare charts and review documentation.
-            Most recently at <strong>Resident Eye Care Associates</strong>, working in Compulink and PointClickCare; before that,
+            Currently with <strong>RTR</strong>, supporting a U.S. eye care client in Compulink and PointClickCare; before that,
             two years in prior authorization at <strong>Optum</strong>, where I learned why a request gets approved, sent
             to a nurse or denied, then a year as the team&rsquo;s subject matter expert.
           </p>

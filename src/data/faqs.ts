@@ -34,10 +34,10 @@ export const FAQS: QA[] = [
   },
   {
     q: 'What kind of role is not a fit?',
-    a: 'My strongest fit is back-office healthcare support. I’m open to limited call handling, but not high-volume inbound calls, outbound sales or cold-calling, and I’d rather say that upfront.',
+    a: 'My strongest fit is back-office healthcare support. I don’t take phone-heavy roles, such as high-volume inbound calls, outbound sales or cold-calling, and I’d rather say that upfront.',
   },
   {
     q: 'When can you start?',
-    a: 'Immediately. I’m open to full-time or part-time remote roles, and to contract work.',
+    a: 'I’m currently employed, so we would agree a start date together. I’m open to full-time or part-time remote roles, and to contract work.',
   },
 ]

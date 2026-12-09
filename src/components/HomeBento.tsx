@@ -38,8 +38,8 @@ const PROJECT_SHOTS = [
 const RECORD = [
   { name: 'Team ranked 1st of 5', role: 'Optum, a team I coached as subject matter expert', work: 'Coaching · Documentation' },
   { name: '1st of 5 teams, multiple months', role: 'Teleperformance, and 1st on my own team', work: 'Booking support' },
-  { name: 'Flyer redesign adopted', role: 'Resident Eye Care Associates', work: 'Approved for ongoing use' },
-  { name: 'Facility headings fixed', role: 'Resident Eye Care Associates', work: 'Noticed by my supervisor' },
+  { name: 'Flyer redesign adopted', role: 'RTR', work: 'Approved for ongoing use' },
+  { name: 'Facility headings fixed', role: 'RTR', work: 'Noticed by my supervisor' },
   { name: 'About 3 hrs to about 1', role: 'Schedule prep, with three macros', work: 'Estimated' },
 ]
 
