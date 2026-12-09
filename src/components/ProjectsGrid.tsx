@@ -10,6 +10,9 @@ import {
   WarningCircle,
   Gear,
   CheckCircle,
+  Paperclip,
+  Receipt,
+  PuzzlePiece,
   type Icon,
 } from '@/components/slab'
 import { BarrelPanel, AIWindow } from './ProjectPanels'
@@ -22,7 +25,7 @@ import ThemedImg from '@/components/ThemedImg'
 
 /**
  * Case Studies. It scrolls like Services and borrows its bands (sgrid__*):
- * the case study on the plate, the three macros as cards, the two smaller
+ * the case study on the plate, the macros and the extension as cards, the two smaller
  * fixes with the flyer illustration, then the diagrams and the systems list,
  * which still open in a near-fullscreen dialog because they are interactive.
  *
@@ -55,7 +58,7 @@ const STAGES: Stage[] = [
   },
 ]
 
-const MACRO_ICONS: Icon[] = [CalendarBlank, EnvelopeSimple, FileText]
+const MACRO_ICONS: Icon[] = [CalendarBlank, EnvelopeSimple, FileText, Paperclip, Receipt, PuzzlePiece]
 
 const leaves = (n: StackNode): StackNode[] => (n.children?.length ? n.children.flatMap(leaves) : [n])
 // Training-only systems stay out of the preview chips; the Systems list labels them.
@@ -129,7 +132,7 @@ export default function ProjectsGrid() {
           I run the daily workflow, then look for ways to improve it.
         </h1>
         <p className="pgrid__lede">
-          Three macros I built with Excel, Outlook and Word, two smaller fixes, and the systems I work in.
+          Five macros and a Chrome extension I built for my daily work, two smaller fixes, and the systems I work in.
         </p>
       </header>
 
@@ -168,10 +171,10 @@ export default function ProjectsGrid() {
           </ol>
         </article>
 
-        {/* The three macros, each card with its full description. */}
+        {/* The five macros and the extension, each card with its full description. */}
         <section className="sgrid__offers" aria-labelledby="macros-title">
           <div className="sgrid__offers-head">
-            <h2 className="sgrid__offers-title" id="macros-title">The three macros</h2>
+            <h2 className="sgrid__offers-title" id="macros-title">Five macros and a Chrome extension</h2>
             <p className="sgrid__offers-sub">Each one turns a multi-step manual task into a few clicks.</p>
           </div>
           <ul className="bento csgrid__cards csgrid__cards--three" role="list">
@@ -183,7 +186,7 @@ export default function ProjectsGrid() {
                     <span className="bento__icon">
                       <MacroIcon size={20} weight="fill" aria-hidden="true" />
                     </span>
-                    <span className="sgrid__service-index">Macro 0{i + 1}</span>
+                    <span className="sgrid__service-index">{a.tag ?? `Macro 0${i + 1}`}</span>
                   </span>
                   <h3 className="bento__title">{a.title}</h3>
                   <p className="bento__desc">{a.desc}</p>

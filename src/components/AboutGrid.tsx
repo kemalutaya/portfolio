@@ -45,7 +45,7 @@ const EXPERIENCE: Role[] = [
   {
     index: '04',
     when: 'Additional',
-    title: 'AI data annotation and transcription at Innodata and TELUS Digital AI; customer sales at Teleperformance; freelance Amazon product research',
+    title: 'AI data annotation and transcription at Innodata and TELUS Digital AI; customer sales at Teleperformance; freelance Amazon and eBay product research',
   },
 ]
 
@@ -58,7 +58,7 @@ export default function AboutGrid() {
           {`Hi, I’m ${profile.firstName}.`}
         </h1>
         <p className="pgrid__lede">
-          A Medical Virtual Administrative Assistant based in the Philippines, supporting U.S. and UK healthcare teams remotely.
+          A Medical Virtual Administrative Assistant based in the Philippines, supporting U.S. and UK healthcare teams remotely, and moving into AI automation work.
         </p>
       </header>
 

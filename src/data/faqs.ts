@@ -10,7 +10,7 @@ export type QA = { q: string; a: string }
 export const FAQS: QA[] = [
   {
     q: 'What hours do you work?',
-    a: 'I’m based in the Philippines (PHT, GMT+8) and work aligned to UK and U.S. business hours. I have night-shift experience, and my most recent role was flexible across time zones.',
+    a: 'I’m based in the Philippines (PHT, GMT+8) and work aligned to UK and U.S. business hours. I have night-shift experience, and my current role is flexible across time zones.',
   },
   {
     q: 'Are you HIPAA trained, and will you sign a BAA?',
@@ -26,15 +26,15 @@ export const FAQS: QA[] = [
   },
   {
     q: 'Which systems have you used?',
-    a: 'Compulink and PointClickCare for EMR work; Availity, NJMMIS, UnitedHealthcare, Davis Vision and March Vision for eligibility; Microsoft Office and Outlook daily. My last role ran on a locked-down remote desktop, so I’m used to working within access controls.',
+    a: 'Compulink and PointClickCare for EMR work; Availity, NJMMIS, UnitedHealthcare, Davis Vision and March Vision for eligibility; Microsoft Office and Outlook daily. My current role runs on a locked-down remote desktop, so I’m used to working within access controls.',
   },
   {
     q: 'Do you use AI tools?',
-    a: 'Yes, Claude and ChatGPT, for drafting, formatting and checking my own work. I keep patient information out of them: anything with PHI stays inside the practice’s own systems. I’ve also completed Claude Academy courses on AI fluency and on what AI can and can’t do.',
+    a: 'Yes, Claude and ChatGPT, for drafting, formatting and checking my own work. I keep patient information out of them: anything with PHI stays inside the practice’s own systems. I’ve also completed Claude Academy courses on AI fluency and on what AI can and can’t do, and I’m learning Claude Code. My automation projects for a family business are still in discovery.',
   },
   {
     q: 'What kind of role is not a fit?',
-    a: 'My strongest fit is back-office healthcare support. I don’t take phone-heavy roles, such as high-volume inbound calls, outbound sales or cold-calling, and I’d rather say that upfront.',
+    a: 'My strongest fit is back-office operations or admin work where I can also build automations. I don’t take phone-heavy roles, such as high-volume inbound calls, outbound sales or cold-calling, and I’d rather say that upfront.',
   },
   {
     q: 'When can you start?',

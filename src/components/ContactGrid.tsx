@@ -75,11 +75,11 @@ export default function ContactGrid() {
       <header className="pgrid__head">
         <span className="pgrid__eyebrow">FAQs / Contact</span>
         <h1 className="pgrid__title" id="contact-title">
-          Looking for a remote healthcare operations role, full-time or part-time.
+          Looking for a remote operations or admin role where I also build automations.
         </h1>
         <p className="pgrid__lede">
           Insurance verification, EMR support, chart preparation or healthcare documentation, remote, on UK or
-          U.S. business hours from the Philippines. Send me the role and I’ll tell you whether I’m a fit.
+          U.S. business hours from the Philippines, full-time or part-time. Send me the role and I’ll tell you whether I’m a fit.
         </p>
       </header>
 

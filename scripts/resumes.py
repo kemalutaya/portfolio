@@ -39,7 +39,8 @@ RESUMES = [
             'years with a U.S. eye care practice (chart prep, EMR records, and insurance eligibility for NJ, PA, '
             'and DE patients), and before that 2 years in prior authorization at Optum, then a year as the '
             'team’s subject matter expert. Built Excel, Outlook, and Word macros that cut daily schedule prep '
-            'from about 3 hours to about 1. Available full-time or part-time on UK or US business hours.'
+            'from about 3 hours to about 1. Now moving into AI automation, open to hybrid admin and automation roles. '
+            'Available full-time or part-time on UK or US business hours.'
         ),
         'jobs': [
             ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RTR_DATES, RTR, [
@@ -61,11 +62,10 @@ RESUMES = [
                 'Noticed facilities missing the heading doctors see on their schedule, and added the missing '
                 'ones on my own for consistency. My supervisor noticed before I mentioned it.',
                 'Redesigned the clinic’s facility flyer. The client adopted it and it went to every partner facility.',
-                'Built three Excel, Outlook, and Word macros: schedule drafts for 18 doctors (1-10 facilities '
-                'each), notifications for 50+ facilities, and doctor-visit flyers with the facility name and date '
-                'filled in.',
-                'Cut daily schedule prep from about 3 hours to about 1 and sent 25+ notifications a day at a '
-                'fast pace with high accuracy.',
+                'Built five macros: schedule drafts for 18 doctors (1-10 facilities each), notifications for 50+ '
+                'facilities, Word flyers (about 5-10 a day), file renaming and attaching, and EOB pre-checks. '
+                'The schedule macro cut daily prep from about 3 hours to about 1.',
+                'Built a Chrome extension that filters PointClickCare patient lists by eligibility threshold.',
             ]),
             ('Subject Matter Expert / Assistant Team Leader', 'Nov 2022 - Oct 2023', OPTUM, [
                 'Promoted to a leadership-track role after two years of prior authorization work on both phone '
@@ -96,7 +96,7 @@ RESUMES = [
             'Prior authorization case documentation and outcome determination',
             'Patient records management, record audits, QA checks, HIPAA-compliant handling of confidential '
             'information',
-            'Microsoft Office (Word, Excel, PowerPoint, Outlook), including Excel, Outlook, and Word macros',
+            'Microsoft Office (Word, Excel, PowerPoint, Outlook), including macros',
         ],
     },
     {
@@ -179,7 +179,8 @@ RESUMES = [
             'Virtual Assistant with 5+ years of administrative and data entry experience, including '
             'high-volume records management, multi-platform data verification, and process documentation '
             'for U.S.-based clients. Skilled in Excel, Google Workspace, and Microsoft Office. Built Excel, '
-            'Outlook, and Word automations that cut a daily 3-hour task to about 1. Available full-time or '
+            'Outlook, and Word automations that cut a daily 3-hour task to about 1. Now moving into AI automation '
+            'work, and open to hybrid admin roles that include building automations. Available full-time or '
             'part-time on UK or US business hours.'
         ),
         'jobs': [
@@ -194,8 +195,9 @@ RESUMES = [
                 'appointments, and conducted record look-ups across facility files.',
                 'Added missing facility headings on my own for consistency, which my supervisor noticed, and '
                 'redesigned the client-facing flyer, which the client adopted.',
-                'Built three Excel, Outlook, and Word automations for schedule drafts, client notifications, and '
-                'templated flyers; cut daily prep time from about 3 hours to about 1.',
+                'Built five macros (schedule drafts, facility notifications, templated flyers, file renaming and '
+                'attaching, EOB pre-checks) and a Chrome extension that filters patient lists; the schedule macro '
+                'cut daily prep time from about 3 hours to about 1.',
             ]),
             ('Subject Matter Expert / Assistant Team Leader', 'Nov 2022 - Oct 2023', OPTUM, [
                 'Promoted into a leadership-track role supporting new agents; trained and coached 10+ agents '
@@ -207,11 +209,11 @@ RESUMES = [
                 'Processed 30-50 inbound requests per day from providers, verifying eligibility and account '
                 'details and entering case data into internal systems.',
             ]),
-            ('Amazon Product Researcher / Lister (Freelance)', 'Nov 2018 - Oct 2019', 'Remote', [
-                'Conducted product and market research, entering and updating product data in Google '
-                'Sheets for seller accounts.',
-                'Created weekly reports on best-sellers and pricing benchmarks; suggested listing '
-                'improvements based on search ranking performance.',
+            ('Product Researcher (Freelance)', 'Nov 2018 - Oct 2019', 'Amazon and eBay stores | Remote', [
+                'Researched and listed products for a client’s Amazon and eBay stores, including FBA products, '
+                'using Zik Analytics and Gorilla Dropshipping.',
+                'Tracked monthly earnings and created weekly best-seller reports in Google Sheets; suggested '
+                'listing improvements based on search ranking performance.',
             ]),
         ],
         'certs': ['Virtual Assistant Training: Ready To Round, 360MVA, VA Of The Future (2024)', HIPAA, AI_TRAINING],

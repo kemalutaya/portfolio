@@ -171,8 +171,8 @@ export default function HomeBento() {
         <CardHead
           Icon={ChartLineUp}
           title="Results"
-          desc="Case study: three macros cut an estimated 3-hour daily task to about 1."
-          more="I built them in Excel, Outlook and Word for 18 doctors' daily schedules, and I still review every draft before it goes out."
+          desc="Case study: my schedule macro cut an estimated 3-hour daily task to about 1."
+          more="It drafts 18 doctors' daily schedules. It is one of five macros and a Chrome extension I built, and I still review every draft before it goes out."
         />
         <div className="bento__media bento__reel" aria-hidden="true">
           <div className="bento__reel-track">

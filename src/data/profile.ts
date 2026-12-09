@@ -62,7 +62,7 @@ export const profile: Profile = {
   // The intro types this line, then flies it into the Home headline.
   displayName: { line1: 'Healthcare back-office,', line2: 'accurate at volume.' },
   hero: {
-    body: 'Insurance verification, EMR support, chart preparation and documentation for U.S. and UK healthcare teams.',
+    body: 'Insurance verification, EMR support, chart preparation and documentation for U.S. and UK healthcare teams. Now moving into AI automation work.',
     portraitSrc: asset('/kem-alutaya.jpg'),
     portraitAlt: 'Nooky Alutaya',
   },

@@ -13,6 +13,8 @@ export type CaseItem = {
   desc: string
   /** Small outcome tag, where the source gives one. */
   note?: string
+  /** Card label; defaults to the macro number. */
+  tag?: string
 }
 
 export const caseStudy = {
@@ -45,7 +47,26 @@ export const automations: CaseItem[] = [
     id: 'flyers',
     title: 'Doctor-visit flyers',
     short: 'Fills in the facility name and visit date on each doctor’s flyer.',
-    desc: 'The same drafting logic, plus filling in the facility name and visit date for each doctor. It took the longest to build: some facility names run long, and the flyer layout had to be adjusted so it would not break.',
+    desc: 'A Word template for each doctor. The macro picks the doctor and fills in the facility, date and day, about 5 to 10 flyers a day and about 50 a week. It took the longest to build: some facility names run long, and the flyer layout had to be adjusted so it would not break.',
+  },
+  {
+    id: 'attachments',
+    title: 'File renaming and attaching',
+    short: 'Renames the files and attaches each one to the right draft.',
+    desc: 'Renames the files and attaches each one to the right draft: two patient list files on each doctor’s schedule email and one on each facility notification. Flyers go out separately. I used to do all of this by hand.',
+  },
+  {
+    id: 'eob',
+    title: 'EOB pre-check',
+    short: 'Highlights the EOBs the client needs to review.',
+    desc: 'Highlights the EOBs the client needs to review, such as POS 11 and deductible cases. One page holds 10+ patient EOBs, and a batch is about 10 pages.',
+  },
+  {
+    id: 'precensus',
+    title: 'Pre-census Chrome extension',
+    short: 'Returns only the patients who meet the client’s eligibility threshold.',
+    desc: 'Reads patient lists from PointClickCare and returns only the patients who meet the client’s eligibility threshold. The client knows about it. A Claude-powered version is planned. No real patient data goes through any AI tool without the client’s written approval.',
+    tag: 'Chrome extension',
   },
 ]
 

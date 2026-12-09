@@ -87,7 +87,7 @@ export const aiStack: StackNode = {
       Icon: Lightning,
       name: 'Office Automation',
       status: 'Daily',
-      what: 'Macros I designed that draft physician schedules, facility notifications and visit flyers, cutting an estimated 3-hour daily task to about 1.',
+      what: 'Macros I designed that draft physician schedules, facility notifications and visit flyers, rename and attach files, and pre-check EOBs. The schedule macro cut an estimated 3-hour daily task to about 1.',
       stack: 'Excel, Outlook and Word macros, built by me',
       logos: [
         { src: TOOL_LOGOS.excel.src, name: 'Excel' },

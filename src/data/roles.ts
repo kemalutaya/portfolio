@@ -174,7 +174,7 @@ export const roles: Record<RoleKey, Role> = {
         bullets: [
           'Reviewed roughly 100 records a shift and prepared around 50 patient charts a day to next-day deadlines.',
           'Ran about 50 data verification checks a day across four portals before records were processed.',
-          'Built three Excel, Outlook and Word macros that cut daily schedule prep from about 3 hours to about 1.',
+          'Built five macros and a Chrome extension for daily work; the schedule macro cut daily schedule prep from about 3 hours to about 1.',
         ],
         note: 'Time saving estimated, based on the previous manual process.',
       },
@@ -206,12 +206,13 @@ export const roles: Record<RoleKey, Role> = {
         ],
       },
       {
-        role: 'Amazon Product Researcher / Lister',
+        role: 'Product Researcher',
         org: 'Freelance',
         dates: 'Nov 2018–Oct 2019 · Remote',
         bullets: [
-          'Cross-platform price research between Amazon and eBay, identifying items with a workable resale margin.',
+          'Researched products for a client’s Amazon and eBay stores, including FBA products, using Zik Analytics and Gorilla Dropshipping.',
           'Pulled product photos and full listing details, and listed 20+ items per day.',
+          'Tracked monthly earnings and built weekly best-seller reports in Google Sheets.',
         ],
       },
       {
