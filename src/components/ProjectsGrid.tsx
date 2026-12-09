@@ -13,6 +13,7 @@ import {
   Paperclip,
   Receipt,
   PuzzlePiece,
+  Robot,
   type Icon,
 } from '@/components/slab'
 import { BarrelPanel, AIWindow } from './ProjectPanels'
@@ -225,6 +226,38 @@ export default function ProjectsGrid() {
                 {flyer.note && <span className="sgrid__chip">{flyer.note}</span>}
               </div>
               <FlyerMock />
+            </li>
+          </ul>
+        </section>
+
+        {/* A practice project on synthetic data, kept apart from the client work above. */}
+        <section className="sgrid__offers" aria-labelledby="practice-title">
+          <div className="sgrid__offers-head">
+            <h2 className="sgrid__offers-title" id="practice-title">A practice project</h2>
+            <p className="sgrid__offers-sub">Simulated, with synthetic data. Not client work.</p>
+          </div>
+          <ul className="bento csgrid__cards" role="list">
+            <li className="bento__card csgrid__card">
+              <span className="csgrid__card-top">
+                <span className="bento__icon">
+                  <Robot size={20} weight="fill" aria-hidden="true" />
+                </span>
+              </span>
+              <h3 className="bento__title">Agent ops sandbox</h3>
+              <p className="bento__desc">
+                A simulated week of AI agent runs at a fictional agency, using mock agents and synthetic data. Small Python
+                scripts sort each run into complete, partial, failed or not run, check outputs and guardrails, and write
+                daily and weekly reports.
+              </p>
+              <a
+                className="sgrid__case-cta"
+                href="https://github.com/kemalutaya/agent-ops-sandbox"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                agent-ops-sandbox on GitHub
+                <ArrowUpRight size={15} weight="bold" aria-hidden="true" />
+              </a>
             </li>
           </ul>
         </section>
