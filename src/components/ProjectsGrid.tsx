@@ -258,6 +258,15 @@ export default function ProjectsGrid() {
                 agent-ops-sandbox on GitHub
                 <ArrowUpRight size={15} weight="bold" aria-hidden="true" />
               </a>
+              <a
+                className="sgrid__case-cta"
+                href="https://kemalutaya.github.io/agent-ops-sandbox/dashboard/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                agent-ops-sandbox dashboard
+                <ArrowUpRight size={15} weight="bold" aria-hidden="true" />
+              </a>
             </li>
           </ul>
         </section>
