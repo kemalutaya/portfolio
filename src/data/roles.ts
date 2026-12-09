@@ -110,7 +110,7 @@ export const roles: Record<RoleKey, Role> = {
       {
         role: 'Medical Virtual Administrative Assistant',
         org: 'Resident Eye Care Associates',
-        dates: 'Nov 2023–Oct 2026 · Remote',
+        dates: 'Nov 2023–Jul 2026 · Remote',
         bullets: [
           'Reviewed roughly 100 patient records a shift and prepared around 50 charts a day, working to next-day deadlines.',
           'Entered ICD-10 and CPT codes, reviewed medication and diagnosis history, and edited physician dictation from voice recordings.',
@@ -170,10 +170,10 @@ export const roles: Record<RoleKey, Role> = {
       {
         role: 'Virtual Administrative Assistant (Back-Office)',
         org: 'Resident Eye Care Associates',
-        dates: 'Nov 2023–Oct 2026 · Remote, full-time',
+        dates: 'Nov 2023–Jul 2026 · Remote, full-time',
         bullets: [
           'Reviewed roughly 100 records a shift and prepared around 50 patient charts a day to next-day deadlines.',
-          'Ran 50+ data verification checks a day across four portals before records were processed.',
+          'Ran about 50 data verification checks a day across four portals before records were processed.',
           'Built three Excel, Outlook and Word macros that cut daily schedule prep from about 3 hours to about 1.',
         ],
         note: 'Time saving estimated, based on the previous manual process.',

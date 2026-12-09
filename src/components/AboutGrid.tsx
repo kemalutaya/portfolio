@@ -26,9 +26,9 @@ type Role = {
 const EXPERIENCE: Role[] = [
   {
     index: '01',
-    when: 'Nov 2023–Oct 2026',
+    when: 'Nov 2023–Jul 2026',
     title: 'Medical Virtual Administrative Assistant, Resident Eye Care Associates',
-    detail: '50+ charts and 50+ eligibility checks a day across Availity, NJMMIS, Davis Vision and March Vision, for a network of 50+ facilities.',
+    detail: 'About 50 charts and about 50 eligibility checks a day across Availity, NJMMIS, Davis Vision and March Vision, supporting 15 to 25 facilities.',
   },
   {
     index: '02',

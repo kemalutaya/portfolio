@@ -56,7 +56,7 @@ export const profile: Profile = {
   // the label keeps that qualifier attached rather than implying a career average.
   stats: [
     { value: '5+ yrs', label: 'Healthcare admin' },
-    { value: '50+', label: 'Charts prepped / day, typical' },
+    { value: '~50', label: 'Charts prepped / day, typical' },
     { value: 'GMT+8', label: 'Covers US & UK hours' },
   ],
   // The intro types this line, then flies it into the Home headline.

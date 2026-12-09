@@ -24,7 +24,7 @@ EDUCATION = 'Bachelor of Science in Computer Engineering, STI College Surigao (A
 HIPAA = 'HIPAA Certified, Biologix (2024, renewed 2026)'
 AI_TRAINING = 'AI Training, Claude Academy: AI Fluency, AI capabilities and limitations (2026)'
 RECA = 'Resident Eye Care Associates'
-RECA_DATES = 'Nov 2023 - Oct 2026'
+RECA_DATES = 'Nov 2023 - Jul 2026'
 OPTUM = 'Optum | Cebu City, Philippines (Hybrid)'
 
 RESUMES = [
@@ -43,15 +43,15 @@ RESUMES = [
         ),
         'jobs': [
             ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
-                'Pre-charted 50+ patient charts a day in Compulink ahead of physician schedules across a network '
-                'of 50+ partner facilities.',
+                'Pre-charted about 50 patient charts a day in Compulink ahead of physician schedules, supporting '
+                '15-25 partner facilities.',
                 'For each chart, reviewed medical history, entered allergies, diagnoses and ICD-10/CPT codes, '
                 'and checked medication and order history for conditions including diabetes, glaucoma, and '
                 'multiple sclerosis.',
-                'Ran 50+ insurance eligibility and benefits checks a day across Availity, NJMMIS, Davis Vision, '
+                'Ran about 50 insurance eligibility and benefits checks a day across Availity, NJMMIS, Davis Vision, '
                 'and March Vision for NJ, PA, and DE patients, confirming coverage before appointments.',
                 'Checked patient status (admitted, discharged, deceased) and medications in PointClickCare for '
-                'the 10-20 facilities on each day’s physician schedule.',
+                'the 15-25 facilities on each day’s physician schedule.',
                 'Ran about 20 diagnosis-based record look-ups (PDPM) a day across facility charts.',
                 'Sent 25+ templated notifications a day to outside facilities to schedule and confirm physician '
                 'visit dates.',
@@ -114,11 +114,11 @@ RESUMES = [
         ),
         'jobs': [
             ('Medical Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
-                'Processed 50+ insurance eligibility and benefits verifications per day, cross-referencing four '
+                'Processed about 50 insurance eligibility and benefits verifications per day, cross-referencing four '
                 'separate platforms against strict accuracy and compliance requirements.',
-                'Pre-charted and entered clinical documentation into structured records for 50+ patient charts per '
+                'Pre-charted and entered clinical documentation into structured records for about 50 patient charts per '
                 'day, following detailed data-entry and compliance guidelines.',
-                'Reviewed and audited facility records daily across a network of 50+ partner facilities, verifying '
+                'Reviewed and audited facility records daily across 15-25 partner facilities, verifying '
                 'and correcting status and demographic data.',
                 'Noticed facilities missing a standard schedule heading and added the missing ones on my own for '
                 'consistency; my supervisor noticed the fix before I mentioned it.',
@@ -185,8 +185,8 @@ RESUMES = [
         'jobs': [
             ('Virtual Administrative Assistant (Back-Office)', 'Remote | ' + RECA_DATES, RECA, [
                 'Maintained and updated records daily across two internal systems, verifying status and '
-                'demographic changes for a network of 50+ facilities.',
-                'Performed 50+ data verification checks per day across four platforms to confirm accuracy '
+                'demographic changes across 15-25 facilities.',
+                'Performed about 50 data verification checks per day across four platforms to confirm accuracy '
                 'before processing.',
                 'Processed documentation including referrals, demographic updates, consent records, and '
                 'dictation, entering corrections directly into records.',

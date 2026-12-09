@@ -76,7 +76,7 @@ const SERVICES: Service[] = [
     index: '01',
     title: 'Insurance Verification',
     description:
-      'Eligibility and benefits verification across Medicare, Medicaid and vision plans: 50+ checks a day across four portals, cross-checking the same patient where plans overlap.',
+      'Eligibility and benefits verification across Medicare, Medicaid and vision plans: about 50 checks a day across four portals, cross-checking the same patient where plans overlap.',
     chip: 'Hands-On, Daily',
     logos: [SHIELD, IDCARD, EYE],
     bullets: ['Availity', 'NJMMIS', 'UnitedHealthcare', 'Davis Vision', 'March Vision'],
@@ -94,7 +94,7 @@ const SERVICES: Service[] = [
     index: '03',
     title: 'Chart Preparation',
     description:
-      'Pre-charting 50+ charts a day for the next day’s physician schedules: allergies, diagnoses and medication history, with anything missing flagged before the visit.',
+      'Pre-charting about 50 charts a day for the next day’s physician schedules: allergies, diagnoses and medication history, with anything missing flagged before the visit.',
     chip: 'Hands-On, Daily',
     logos: [BUILDING, DATABASE, DOC],
     bullets: ['Allergies & diagnoses', 'Medication history', 'PDPM lookups'],

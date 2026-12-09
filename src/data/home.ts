@@ -26,9 +26,9 @@ export type HomeRow = { Icon?: Icon; title: string; note: string; when?: string;
 // title cut to "Prior Authorization Su..." reads as a mistake.
 export const ROLES: HomeRow[] = [
   { Icon: UserFocus, title: 'Medical Admin VA', note: 'Back-office, 3 years at a U.S. practice' },
-  { Icon: ShieldCheck, title: 'Insurance Verification', note: '50+ checks a day across 4 portals' },
+  { Icon: ShieldCheck, title: 'Insurance Verification', note: 'About 50 checks a day across 4 portals' },
   { Icon: Stamp, title: 'Prior Authorization', note: '2 years at Optum, 8 U.S. states' },
-  { Icon: ClipboardText, title: 'Chart Prep & Records', note: '50+ charts a day in Compulink' },
+  { Icon: ClipboardText, title: 'Chart Prep & Records', note: 'About 50 charts a day in Compulink' },
   { Icon: Keyboard, title: 'VA / Data Entry', note: 'High-volume entry, Excel macros' },
 ]
 
